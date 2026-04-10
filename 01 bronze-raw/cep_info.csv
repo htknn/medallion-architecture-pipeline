@@ -1,0 +1,35 @@
+cep,logradouro,complemento,unidade,bairro,localidade,uf,estado,regiao,ibge,gia,ddd,siafi
+01001-000,Praça da Sé,lado ímpar,,Sé,São Paulo,SP,São Paulo,Sudeste,3550308,1004,11,7107
+20040-020,Praça Pio X,lado ímpar,,Centro,Rio de Janeiro,RJ,Rio de Janeiro,Sudeste,3304557,,21,6001
+30130-010,Praça Sete de Setembro,,,Centro,Belo Horizonte,MG,Minas Gerais,Sudeste,3106200,,31,4123
+40010-000,Avenida da França,,,Comércio,Salvador,BA,Bahia,Nordeste,2927408,,71,3849
+50010-020,Rua Ulhoa Cintra,,,Santo Antônio,Recife,PE,Pernambuco,Nordeste,2611606,,81,2531
+60020-030,Rua General Sampaio,até 1788/1789,,Centro,Fortaleza,CE,Ceará,Nordeste,2304400,,85,1389
+12090-090,Rua das Palmas,,,Campos Elíseos,Taubaté,SP,São Paulo,Sudeste,3554102,6889,12,7183
+13010-100,Praça Rodrigo Octávio,,,Centro,Campinas,SP,São Paulo,Sudeste,3509502,2446,19,6291
+14020-110,Rua Murched Cury,,,Jardim América,Ribeirão Preto,SP,São Paulo,Sudeste,3543402,5824,16,6969
+15030-120,Rua Jacinto Honório de Mello,,,Jardim Canaã,São José do Rio Preto,SP,São Paulo,Sudeste,3549805,6476,17,7097
+17050-140,Rua André dos Santos Rodrigues,,,Vila Martha,Bauru,SP,São Paulo,Sudeste,3506003,2094,14,6219
+18060-150,Rua Doutor Júlio Prestes,,,Vila Carvalho,Sorocaba,SP,São Paulo,Sudeste,3552205,6695,15,7145
+23020-200,Caminho da Ilha,,,Guaratiba,Rio de Janeiro,RJ,Rio de Janeiro,Sudeste,3304557,,21,6001
+24030-210,Travessa Marquês de Paraná,,,Centro,Niterói,RJ,Rio de Janeiro,Sudeste,3303302,,21,5865
+25040-220,Rua Kemal Pacha,,,Vila Santo Antônio,Duque de Caxias,RJ,Rio de Janeiro,Sudeste,3301702,,21,5833
+26050-230,Avenida Júlio Rodrigues de Sousa,,,Santa Rita,Nova Iguaçu,RJ,Rio de Janeiro,Sudeste,3303500,,21,5869
+28070-250,Rua Doutor Matos,,,Parque Visconde de Ururaí,Campos dos Goytacazes,RJ,Rio de Janeiro,Sudeste,3301009,,22,5819
+31010-280,Rua Tenente Vitórino,,,Santa Tereza,Belo Horizonte,MG,Minas Gerais,Sudeste,3106200,,31,4123
+33030-300,Rua Aristóteles Teixeira de Sales,,,Nossa Senhora das Graças,Santa Luzia,MG,Minas Gerais,Sudeste,3157807,,31,5155
+35050-320,Rua GH,,,São José,Governador Valadares,MG,Minas Gerais,Sudeste,3127701,,33,4553
+36060-330,Rua Natalina Andrade Guerra,,,Linhares,Juiz de Fora,MG,Minas Gerais,Sudeste,3136702,,32,4733
+37070-340,Rua Rio Madeira,,,Imaculada Conceição,Varginha,MG,Minas Gerais,Sudeste,3170701,,35,5413
+38080-350,Rua Neffy Miguel,,,Conjunto Cássio Rezende,Uberaba,MG,Minas Gerais,Sudeste,3170107,,34,5401
+49010-460,Rua Geru,,,Centro,Aracaju,SE,Sergipe,Nordeste,2800308,,79,3105
+50020-470,Rua do Dique,,,São José,Recife,PE,Pernambuco,Nordeste,2611606,,81,2531
+51030-480,Rua Antônio Vicente,,,Boa Viagem,Recife,PE,Pernambuco,Nordeste,2611606,,81,2531
+52040-490,Rua Brasil,,,Campo Grande,Recife,PE,Pernambuco,Nordeste,2611606,,81,2531
+58010-550,Rua Visconde de Inhaúma,,,Varadouro,João Pessoa,PB,Paraíba,Nordeste,2507507,,83,2051
+59020-560,Rua Desembargador Virgílio Dantas,,,Barro Vermelho,Natal,RN,Rio Grande do Norte,Nordeste,2408102,,84,1761
+62050-590,Rua Rosa de Sá,,,Cohab I,Sobral,CE,Ceará,Nordeste,2312908,,88,1559
+66090-630,Bloco Trinta,(Cj Iapi),,São Brás,Belém,PA,Pará,Norte,1501402,,91,0427
+68020-650,Avenida Curuá-Una,de 3204/3205 a 3599/3600,,São José Operário,Santarém,PA,Pará,Norte,1506807,,93,0535
+69030-660,Rua Percides,,,Vila da Prata,Manaus,AM,Amazonas,Norte,1302603,,92,0255
+95020-920,Avenida Júlio de Castilhos,1478,Edifício Pastoreio,Centro,Caxias do Sul,RS,Rio Grande do Sul,Sul,4305108,,54,8599
