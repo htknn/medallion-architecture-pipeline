@@ -60,16 +60,15 @@ The pipeline is organized into three layers:
 
 ## Project Structure
 
-├── 01 bronze-raw/
-├── 02 silver-validated/
-├── 03 gold-enriched/
-├── get_data.py
-├── normalize_data.py
-├── populate_db.py
-├── db.py
-├── docker-compose.yml
-└── data-view.ipynb
-
+- 01 bronze-raw/
+- 02 silver-validated/
+- 03 gold-enriched/
+- get_data.py
+- normalize_data.py
+- populate_db.py
+- db.py
+- docker-compose.yml
+- data-view.ipynb
 
 ---
 
