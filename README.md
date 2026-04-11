@@ -70,23 +70,6 @@ The pipeline is organized into three layers:
 - docker-compose.yml
 - data-view.ipynb
 
----
-
-## How to Run
-
-### Start PostgreSQL
-docker-compose up -d
-
-### Ingest data
-python get_data.py
-
-### Transform data
-python normalize_data.py
-
-### Load data into database
-python populate_db.py
-
-
 ### Run analysis
 
 Open:
